@@ -38,4 +38,4 @@ You can have a look at where the existing `#[cfg]` statements are (and what you 
 Once you have ripgrep installed, run the command, `rg 'feature = "s'` to find all the `#[cfg]` statements.
 
 ## Congratulations
-Once you've done these 3 things, you should have a fully functioning chip. Woohoo! Don't forget to send us a PR so everyone can benefit. And next you may want to [Add a new board](http://github.com/atsamd-rs/wiki/Adding-a-new-board)
+Once you've done these 3 things, you should have a fully functioning chip. Woohoo! Don't forget to send us a PR so everyone can benefit. And next you may want to [Add a new board](https://github.com/atsamd-rs/atsamd/wiki/Adding-a-new-board)
