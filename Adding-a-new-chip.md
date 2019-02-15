@@ -1,4 +1,3 @@
-# Adding a new chip
 So, you have a shiny new samd21 or samd51, but the specific chip isn't supported by us yet. What do you do? Never fear, this guide is here to help!
 
 ## Generating the PAC
