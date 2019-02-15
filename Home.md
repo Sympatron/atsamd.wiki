@@ -1,1 +1,1 @@
-Welcome to the atsamd wiki!
+Welcome to the atsamd-rs wiki!
