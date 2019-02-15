@@ -1,1 +1,1 @@
-This page will be filled in shortly.
+This page will be filled in shortly. If it's not filled in yet, join [gitter](https://gitter.im/atsamd-rs/community) and yell at @sajattack.
