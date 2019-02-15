@@ -34,5 +34,8 @@ cp -r ../metro_m4/.cargo .
 ## Testing
 Follow the instructions in the main README of atsamd-rs/atsamd to build and flash your blinky. If it blinks, you're good to go.
 
+## Adding your board to the build system
+Add your board to `build-all.sh` and `build-docs.py`
+
 ## Congratulations
 Woohoo! You did it. Don't forget to send us a PR so everyone can use your changes.
