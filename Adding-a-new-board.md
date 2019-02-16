@@ -23,7 +23,7 @@ This file is where your the pin mappings of your board are defined. Before we ge
 The only things you should need to change in this file are the `extern crate gemma_m0 as hal;` statement, and possibly the pin your LED is on if you don't have a pin named d13.
 
 ## Editing README.md
-Provide a description of your board and a link to your documentation or where to buy it.
+Provide a description of your board and a link to your documentation or where to buy it. Also add to the main README.md to let people know your board is part of this github repo.
 
 ## Adding .cargo/config (SAMD51 only)
 The `.cargo/config` file tells cargo which architecture to compile for, and since SAMD51 is a different architecture than SAMD21, we need this file. Copy it from the Metro M4.
