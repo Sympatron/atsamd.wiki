@@ -27,7 +27,7 @@ pub use atsamd51j19a as target_device;
 ```
 
 ## Configuring chip-specific functionality
-Let's say your chip-variant has a difference from the ones we've already implemented the HAL for, like 8 SERCOMs instead of 4 or 6. What would you do then? Well, you would add a new `#[cfg(feature = "CHIP_NAME")] statement, using the features we created in the last section. Going along with the 8 SERCOM example, you would edit hal/src/sercom51/pads.rs and add
+Let's say your chip-variant has a difference from the ones we've already implemented the HAL for, like 8 SERCOMs instead of 4 or 6. What would you do then? Well, you would add a new `#[cfg(feature = "CHIP_NAME")]` statement, using the features we created in the last section. Going along with the 8 SERCOM example, you would edit hal/src/sercom51/pads.rs and add
 ``` 
 #[cfg(feature = "samd51p20a")] 
 pad!(
