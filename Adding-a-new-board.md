@@ -20,7 +20,11 @@ This file specifies how much RAM and flash your board has, and at what address i
 This file is where your the pin mappings of your board are defined. Before we get to defining the pins though, once again we have to replace `atsamd21e18a` with our chip name. Now, when you go about defining pins, all you do is `pin PIN_NAME = MCU_PIN_NAME`. For example, if you have `pin d0 = a4`, that means your board has a pin named d0 that corresponds to the microcontroller's PA04 pin.
 
 ## Editing examples/blinky_basic.rs
-The only things you should need to change in this file are the `extern crate gemma_m0 as hal;` statement, and possibly the pin your LED is on if you don't have a pin named d13.
+Change the `extern crate gemma_m0 as hal;` statement to match your board name. Determine whether your board uses an internal or external clock (schematics are helpful here), and select the correct method in this line: 
+
+`let mut clocks = GenericClockController::with_internal_32kosc`
+
+You may also need to update the name of the pin for your LED if it isn't on a pin named d13.
 
 ## Editing README.md
 Provide a description of your board and a link to your documentation or where to buy it. Also add to the main README.md to let people know your board is part of this github repo.
