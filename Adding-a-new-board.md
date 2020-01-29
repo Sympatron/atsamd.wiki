@@ -11,7 +11,7 @@ $ rm Cargo.lock
 ```
 
 ## Editing Cargo.toml
-Set the name field of Cargo.toml to your board's name, the version to 0.1.0, and the author to your name and email. Set the documentation link to "https://atsamd-rs.github.io/atsamd/YOUR_CHIP_NAME/YOUR_BOARD_NAME/". Under `[features]`, replace `samd21e18a` with your chip name. If you're working on a samd51 board, also add `samd51 = []` as a feature. This lets the hal know you have a samd51, and makes all the changes required for samd51 boards.
+Set the name field of Cargo.toml to your board's name, the version to 0.1.0, and the author to your name and email. Under `[features]`, replace `samd21e18a` with your chip name. If you're working on a samd51 board, also add `samd51 = []` as a feature. This lets the hal know you have a samd51, and makes all the changes required for samd51 boards.
 
 ## Editing memory.x
 This file specifies how much RAM and flash your board has, and at what address in the memory map these regions exist. It also offsets the start address of flash by a certain amount, so you don't accidentally overwrite your bootloader. The Gemma M0 has 256K of flash, an 8K bootloader, and 32K of RAM. Replace these values in the file with the correct values for your board.
