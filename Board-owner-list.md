@@ -6,6 +6,7 @@ If you own one or more of these boards and would like to help with testing, plea
 
 | Board Support Package | Peripheral Access Crate | Owners |
 |:----------------------|:------------------------|:-------|
+| [arduino_mkr1000](https://github.com/atsamd-rs/atsamd/tree/master/boards/arduino_mkr1000) | [atsamd21g18a](https://github.com/atsamd-rs/atsamd/tree/master/pac/atsamd21g18a) | [@NightWatchman](https://github.com/NightWatchman) |
 | [arduino_mkrvidor4000](https://github.com/atsamd-rs/atsamd/tree/master/boards/arduino_mkrvidor4000) | [atsamd21g18a](https://github.com/atsamd-rs/atsamd/tree/master/pac/atsamd21g18a) | [@sameer](https://github.com/sameer) |
 | [arduino_mkrzero](https://github.com/atsamd-rs/atsamd/tree/master/boards/arduino_mkrzero) | [atsamd21g18a](https://github.com/atsamd-rs/atsamd/tree/master/pac/atsamd21g18a) | [@djmcgill](https://github.com/djmcgill) |
 | [arduino_nano33iot](https://github.com/atsamd-rs/atsamd/tree/master/boards/arduino_nano33iot) | [atsamd21g18a](https://github.com/atsamd-rs/atsamd/tree/master/pac/atsamd21g18a) | [@guswynn](https://github.com/guswynn), [@nebelgrau77](https://github.com/nebelgrau77) |
