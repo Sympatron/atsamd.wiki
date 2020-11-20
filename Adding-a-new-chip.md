@@ -6,30 +6,30 @@ A peripheral access crate, or PAC, is the low(ish)-level interface for changing 
 ## Adding the PAC to the HAL
 Open up `hal/Cargo.toml` in your favourite editor, and add a new dependency section and feature like the ones below, with your chip name instead of `atsamd51j19a`:
 ```
-[dependencies.atsamd51j19a]
-path = "../pac/atsamd51j19a"
+[dependencies.atsamd51j]
+path = "../pac/atsamd51j"
 version = "~0.4"
 optional = true
 ```
 ```
 [features]
-samd51j19a = ["atsamd51j19a"]
-samd51j19a-rt = ["atsamd51j19a", "atsamd51j19a/rt"]
+samd51j19a = ["atsamd51j"]
+samd51j19a-rt = ["atsamd51j", "atsamd51j/rt"]
 ```
 Note that you don't want to add a new [features] section, but add to the existing one.
 
 Also, add a section similar to the following to hal/src/lib.rs, again, with your chip name:
 ```rust
-#[cfg(feature = "samd51j19a")]
-pub extern crate atsamd51j19a;
-#[cfg(feature = "samd51j19a")]
-pub use atsamd51j19a as target_device;
+#[cfg(feature = "samd51j")]
+pub extern crate atsamd51j;
+#[cfg(feature = "samd51j")]
+pub use atsamd51j as target_device;
 ```
 
 ## Configuring chip-specific functionality
 Let's say your chip-variant has a difference from the ones we've already implemented the HAL for, like 8 SERCOMs instead of 4 or 6. What would you do then? Well, you would add a new `#[cfg(feature = "CHIP_NAME")]` statement, using the features we created in the last section. Going along with the 8 SERCOM example, you would edit hal/src/sercom51/pads.rs and add
 ``` 
-#[cfg(feature = "samd51p20a")] 
+#[cfg(feature = "samd51p")] 
 pad!(
     pub enum Sercom6Pad0 {
     [... the rest omitted for brevity]
